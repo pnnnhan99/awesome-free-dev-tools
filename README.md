@@ -336,7 +336,13 @@
       <td style="text-align: center; vertical-align: middle;">Free: Open Source (MIT); paid plans available for team and cloud features</td>
       <td style="text-align: right; vertical-align: middle;">🟢</td>
     </tr>
-  </tbody>
+      <tr>
+      <td style="vertical-align: middle;"><a href="https://github.com/z99wE/soloknuckle">Soloknuckle</a></td>
+      <td style="vertical-align: middle;">Local production-hygiene gate for AI coding agents</td>
+      <td style="text-align: center; vertical-align: middle;">Free</td>
+      <td style="text-align: right; vertical-align: middle;">🟢</td>
+    </tr>
+</tbody>
 </table>
 
 ---
