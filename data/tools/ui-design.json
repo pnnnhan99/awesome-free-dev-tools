@@ -5,5 +5,12 @@
         "category": "UI & Design",
         "purpose": "Clone/recreate web UI elements",
         "pricing": "Free"
+    },
+    {
+        "name": "Kite",
+        "url": "https://kite.new",
+        "category": "UI & Design",
+        "purpose": "Design canvas where AI agents (Claude, Cursor, Codex) draw editable layers over a hosted MCP server; copy frames as HTML, React or Tailwind",
+        "pricing": "Free Tier: unlimited editors, 3 files, 100 agent actions/day, no AI credits"
     }
 ]
