@@ -238,7 +238,7 @@
     </tr>
     <tr>
       <td style="vertical-align: middle;"><a href="https://sandscale.dev">Sandscale</a></td>
-      <td style="vertical-align: middle;">Firecracker microVM sandboxes and cloud workspaces for AI coding agents, with a remote MCP server, CLI and audit log</td>
+      <td style="vertical-align: middle;">Moves coding-agent work off the laptop. Each developer gets up to 30 environments, each with up to 16 cores and 32 GB of memory.</td>
       <td style="text-align: center; vertical-align: middle;">Free Tier: 100 awake vCPU-hours/month, 3 boxes at once, 5 GB storage, one workspace</td>
       <td style="text-align: right; vertical-align: middle;">🟢</td>
     </tr>
