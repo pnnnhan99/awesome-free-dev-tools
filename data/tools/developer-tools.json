@@ -26,5 +26,12 @@
         "category": "Developer Tools",
         "purpose": "Create and run mock REST APIs locally to develop and test frontend applications without a live backend",
         "pricing": "Free: Open Source (MIT); paid plans available for team and cloud features"
+    },
+    {
+        "name": "500Toolbox",
+        "url": "https://www.500toolbox.com/",
+        "category": "Developer Tools",
+        "purpose": "500+ free online tools including developer utilities, plus an MCP server with 30 tools for AI assistants",
+        "pricing": "Free Tier"
     }
 ]
