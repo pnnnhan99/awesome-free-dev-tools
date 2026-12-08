@@ -5,5 +5,12 @@
         "category": "UI & Design",
         "purpose": "Clone/recreate web UI elements",
         "pricing": "Free"
+    },
+    {
+        "name": "FrameSprite",
+        "url": "https://www.framesprite.com/tools/sprite-sheet",
+        "category": "UI & Design",
+        "purpose": "Free no-login browser Sprite Sheet Slicer/Packer (pack up to 128 frames, slice to ZIP, pixel art resize) and 2D Tilemap Builder",
+        "pricing": "Free (Browser tools: 100% free, no account; AI Studio: 30 free credits on signup)"
     }
 ]
