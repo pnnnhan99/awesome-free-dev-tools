@@ -21,6 +21,13 @@
         "pricing": "Free: Open Source (MIT); paid plans available for additional features"
     },
     {
+        "name": "DidItReset",
+        "url": "https://diditreset.com",
+        "category": "Developer Tools",
+        "purpose": "Tracks verified global OpenAI Codex usage-limit resets and banked resets, with a 24/48-hour reset forecast and a personal weekly-reset countdown",
+        "pricing": "Free"
+    },
+    {
         "name": "Mockoon",
         "url": "https://mockoon.com/",
         "category": "Developer Tools",
