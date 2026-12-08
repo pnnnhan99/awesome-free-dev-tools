@@ -26,5 +26,19 @@
         "category": "Developer Tools",
         "purpose": "Create and run mock REST APIs locally to develop and test frontend applications without a live backend",
         "pricing": "Free: Open Source (MIT); paid plans available for team and cloud features"
+    },
+    {
+        "name": "FPSDEN",
+        "url": "https://fpsden.com",
+        "category": "Developer Tools",
+        "purpose": "In-browser JSON/CSV conversion, case conversion, word counter, UUID generator, and random pickers with local processing and no signup",
+        "pricing": "Free: All 19 browser tools are free with no signup or upload required"
+    },
+    {
+        "name": "MyWiFiQR",
+        "url": "https://mywifiqr.com",
+        "category": "Developer Tools",
+        "purpose": "Generate static QR codes in the browser for WiFi, links, vCards, and menus with PNG and SVG export",
+        "pricing": "Free: Free with no paid tier, watermark, export limit, or subscription"
     }
 ]
