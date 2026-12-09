@@ -1,9 +1,16 @@
 [
-    {
-        "name": "SePay",
-        "url": "https://sepay.vn",
-        "category": "Payment",
-        "purpose": "Payment integration (VietQR & Banking)",
-        "pricing": "Free"
-    }
+  {
+    "name": "SePay",
+    "url": "https://sepay.vn",
+    "category": "Payment",
+    "purpose": "Payment integration (VietQR & Banking)",
+    "pricing": "Free"
+  },
+  {
+    "name": "VietBulk QR",
+    "url": "https://vutantai95.github.io/paydesk-tools/tools/vietbulk/",
+    "category": "Payment",
+    "purpose": "Offline bulk EMVCo VietQR generator (57 VN banks, CSV batch export & MIT Python SDK)",
+    "pricing": "Free"
+  }
 ]
