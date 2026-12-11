@@ -12,5 +12,12 @@
         "category": "Storage & Media",
         "purpose": "Compress multiple JPG, PNG and WebP images in the browser; adjust output quality and download images individually or as a ZIP",
         "pricing": "Free: No account required"
+    },
+    {
+        "name": "LaunchReel",
+        "url": "https://suyuelab.com/launchreel/?ref=awesome_free_dev_tools",
+        "category": "Storage & Media",
+        "purpose": "Zero-upload browser 3D screen recorder and MP4 product demo studio powered by WebCodecs",
+        "pricing": "Free Tier: Unlimited 720p30 local MP4 export with no account required (Pro 1080p60 is optional one-time)"
     }
 ]
