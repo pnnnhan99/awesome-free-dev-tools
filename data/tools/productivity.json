@@ -5,5 +5,12 @@
         "category": "Productivity",
         "purpose": "Documentation, planning and notes",
         "pricing": "Free Tier"
+    },
+    {
+        "name": "AI Tool One",
+        "url": "https://aitoolone.com",
+        "category": "Productivity",
+        "purpose": "70+ free browser tools for PDF, image, document and data work: merge, split, compress and sign PDFs, compress and convert images, turn a chat prompt into an Excel sheet, and format JSON, YAML and XML. Everything runs client-side, so files are not uploaded, and no account is needed.",
+        "pricing": "Free: every tool is usable without an account or payment; no paid tier"
     }
 ]
