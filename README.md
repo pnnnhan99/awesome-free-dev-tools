@@ -18,8 +18,8 @@
 
 | Metric | Value |
 |---|---|
-| Total Tools | 55 |
-| 🟢 Online | 55 |
+| Total Tools | 56 |
+| 🟢 Online | 56 |
 | 🔴 Offline | 0 |
 | Last Updated | 12/11/2026, 8:11:35 PM (GMT+7) |
 
@@ -334,6 +334,12 @@
       <td style="vertical-align: middle;"><a href="https://mockoon.com/">Mockoon</a></td>
       <td style="vertical-align: middle;">Create and run mock REST APIs locally to develop and test frontend applications without a live backend</td>
       <td style="text-align: center; vertical-align: middle;">Free: Open Source (MIT); paid plans available for team and cloud features</td>
+      <td style="text-align: right; vertical-align: middle;">🟢</td>
+    </tr>
+    <tr>
+      <td style="vertical-align: middle;"><a href="https://autocatsol.com/dev/">AutoCat Dev Tools</a></td>
+      <td style="vertical-align: middle;">32 browser-based utilities for developers: JSON, SQL and CSV formatting, regex testing, JWT decoding, text diffing, PDF merging and cron schedule parsing, all computed in the tab</td>
+      <td style="text-align: center; vertical-align: middle;">Free: no account, no upload, no usage limit</td>
       <td style="text-align: right; vertical-align: middle;">🟢</td>
     </tr>
   </tbody>
