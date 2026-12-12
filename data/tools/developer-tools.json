@@ -26,5 +26,12 @@
         "category": "Developer Tools",
         "purpose": "Create and run mock REST APIs locally to develop and test frontend applications without a live backend",
         "pricing": "Free: Open Source (MIT); paid plans available for team and cloud features"
+    },
+    {
+        "name": "AutoCat Dev Tools",
+        "url": "https://autocatsol.com/dev/",
+        "category": "Developer Tools",
+        "purpose": "32 browser-based utilities for developers: JSON, SQL and CSV formatting, regex testing, JWT decoding, text diffing, PDF merging and cron schedule parsing, all computed in the tab",
+        "pricing": "Free: no account, no upload, no usage limit"
     }
 ]
