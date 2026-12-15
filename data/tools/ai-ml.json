@@ -5,5 +5,12 @@
         "category": "AI & ML",
         "purpose": "AI models, datasets, and Spaces hosting",
         "pricing": "Free Tier"
+    },
+    {
+        "name": "Health Vietnam",
+        "url": "https://github.com/healthvietnam/healthvietnam.com",
+        "category": "AI & ML",
+        "purpose": "Open 15-language medical directory, 5 Agent Skills, OpenAPI 3.1 REST API, and zero-auth Streamable HTTP Remote MCP server (37 clinical calculators; 41 browser-private tools on web)",
+        "pricing": "100% Free (CC BY 4.0, no API key or signup)"
     }
 ]
