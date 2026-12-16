@@ -47,5 +47,12 @@
         "category": "Social & Messaging Automation",
         "purpose": "Official Facebook Messenger platform samples",
         "pricing": "Open Source"
+    },
+    {
+        "name": "X MCP",
+        "url": "https://github.com/CancelYourSaas/x-mcp",
+        "category": "Social & Messaging Automation",
+        "purpose": "MCP server to find top X posts and reply opportunities, draft, schedule and post through a Chrome extension in your own logged-in browser",
+        "pricing": "Free: Open Source (MIT); uses your own X account; paid extras coming soon"
     }
 ]

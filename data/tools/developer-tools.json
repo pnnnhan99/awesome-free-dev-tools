@@ -26,5 +26,19 @@
         "category": "Developer Tools",
         "purpose": "Create and run mock REST APIs locally to develop and test frontend applications without a live backend",
         "pricing": "Free: Open Source (MIT); paid plans available for team and cloud features"
+    },
+    {
+        "name": "AI Detector",
+        "url": "https://github.com/CancelYourSaas/ai-detector",
+        "category": "Developer Tools",
+        "purpose": "Flags AI-sounding copy in repos, git pushes and live sites with explainable tell rules and a local classifier, as an MCP server, CLI and push gate",
+        "pricing": "Free: Open Source (MIT); paid extras coming soon"
+    },
+    {
+        "name": "SEO MCP",
+        "url": "https://github.com/CancelYourSaas/seo-mcp",
+        "category": "Developer Tools",
+        "purpose": "MCP server for Google Search Console, GA4, Bing Webmaster, IndexNow, site crawling, and AI-readiness and AI-visibility checks",
+        "pricing": "Free: Open Source (MIT); uses your own Google, Bing, GA4 and Anthropic keys; paid extras coming soon"
     }
 ]

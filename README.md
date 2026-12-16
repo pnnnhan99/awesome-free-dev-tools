@@ -4,8 +4,8 @@
   <img width="300" alt="Awesome Free Dev Tools" src="awesome-free-dev-tools.png">
 </div>
 
-[![Total Tools](https://img.shields.io/badge/Total_Tools-55-blue?style=for-the-badge)](https://github.com/pnnnhan99/awesome-free-dev-tools)
-[![Online](https://img.shields.io/badge/Online-55-brightgreen?style=for-the-badge)](https://github.com/pnnnhan99/awesome-free-dev-tools)
+[![Total Tools](https://img.shields.io/badge/Total_Tools-61-blue?style=for-the-badge)](https://github.com/pnnnhan99/awesome-free-dev-tools)
+[![Online](https://img.shields.io/badge/Online-61-brightgreen?style=for-the-badge)](https://github.com/pnnnhan99/awesome-free-dev-tools)
 [![Offline](https://img.shields.io/badge/Offline-0-red?style=for-the-badge)](https://github.com/pnnnhan99/awesome-free-dev-tools)
 [![Auto Update](https://img.shields.io/badge/Auto_Update-Active-purple?style=for-the-badge&logo=github-actions)](https://github.com/pnnnhan99/awesome-free-dev-tools)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge)](https://opensource.org/licenses/MIT)
@@ -18,8 +18,8 @@
 
 | Metric | Value |
 |---|---|
-| Total Tools | 55 |
-| 🟢 Online | 55 |
+| Total Tools | 61 |
+| 🟢 Online | 61 |
 | 🔴 Offline | 0 |
 | Last Updated | 12/16/2026, 5:47:35 PM (GMT+7) |
 
@@ -336,6 +336,18 @@
       <td style="text-align: center; vertical-align: middle;">Free: Open Source (MIT); paid plans available for team and cloud features</td>
       <td style="text-align: right; vertical-align: middle;">🟢</td>
     </tr>
+    <tr>
+      <td style="vertical-align: middle;"><a href="https://github.com/CancelYourSaas/ai-detector">AI Detector</a></td>
+      <td style="vertical-align: middle;">Flags AI-sounding copy in repos, git pushes and live sites with explainable tell rules and a local classifier, as an MCP server, CLI and push gate</td>
+      <td style="text-align: center; vertical-align: middle;">Free: Open Source (MIT); paid extras coming soon</td>
+      <td style="text-align: right; vertical-align: middle;">🟢</td>
+    </tr>
+    <tr>
+      <td style="vertical-align: middle;"><a href="https://github.com/CancelYourSaas/seo-mcp">SEO MCP</a></td>
+      <td style="vertical-align: middle;">MCP server for Google Search Console, GA4, Bing Webmaster, IndexNow, site crawling, and AI-readiness and AI-visibility checks</td>
+      <td style="text-align: center; vertical-align: middle;">Free: Open Source (MIT); uses your own Google, Bing, GA4 and Anthropic keys; paid extras coming soon</td>
+      <td style="text-align: right; vertical-align: middle;">🟢</td>
+    </tr>
   </tbody>
 </table>
 
@@ -455,6 +467,12 @@
       <td style="vertical-align: middle;"><a href="https://notion.so">Notion</a></td>
       <td style="vertical-align: middle;">Documentation, planning and notes</td>
       <td style="text-align: center; vertical-align: middle;">Free Tier</td>
+      <td style="text-align: right; vertical-align: middle;">🟢</td>
+    </tr>
+    <tr>
+      <td style="vertical-align: middle;"><a href="https://github.com/CancelYourSaas/publishr-mcp">Publishr</a></td>
+      <td style="vertical-align: middle;">MCP server that writes, scores and publishes SEO articles to WordPress, Ghost, Notion, Shopify, HubSpot or a webhook from Claude</td>
+      <td style="text-align: center; vertical-align: middle;">Free: Open Source (MIT); uses your own publishing accounts; paid extras coming soon</td>
       <td style="text-align: right; vertical-align: middle;">🟢</td>
     </tr>
   </tbody>
@@ -591,6 +609,12 @@
       <td style="text-align: center; vertical-align: middle;">Open Source</td>
       <td style="text-align: right; vertical-align: middle;">🟢</td>
     </tr>
+    <tr>
+      <td style="vertical-align: middle;"><a href="https://github.com/CancelYourSaas/x-mcp">X MCP</a></td>
+      <td style="vertical-align: middle;">MCP server to find top X posts and reply opportunities, draft, schedule and post through a Chrome extension in your own logged-in browser</td>
+      <td style="text-align: center; vertical-align: middle;">Free: Open Source (MIT); uses your own X account; paid extras coming soon</td>
+      <td style="text-align: right; vertical-align: middle;">🟢</td>
+    </tr>
   </tbody>
 </table>
 
@@ -618,6 +642,18 @@
       <td style="vertical-align: middle;"><a href="https://piccollages.com/compress-image">PicCollages</a></td>
       <td style="vertical-align: middle;">Compress multiple JPG, PNG and WebP images in the browser; adjust output quality and download images individually or as a ZIP</td>
       <td style="text-align: center; vertical-align: middle;">Free: No account required</td>
+      <td style="text-align: right; vertical-align: middle;">🟢</td>
+    </tr>
+    <tr>
+      <td style="vertical-align: middle;"><a href="https://github.com/CancelYourSaas/hookcut-mcp">Hookcut</a></td>
+      <td style="vertical-align: middle;">MCP server that turns long videos into branded, captioned vertical shorts, with your AI picking the moments</td>
+      <td style="text-align: center; vertical-align: middle;">Free: Open Source (MIT); runs locally via npx and uv; paid extras coming soon</td>
+      <td style="text-align: right; vertical-align: middle;">🟢</td>
+    </tr>
+    <tr>
+      <td style="vertical-align: middle;"><a href="https://github.com/CancelYourSaas/slidecut-mcp">Slidecut</a></td>
+      <td style="vertical-align: middle;">MCP server that writes and renders TikTok and Instagram photo slideshows locally</td>
+      <td style="text-align: center; vertical-align: middle;">Free: Open Source (MIT); runs locally via npx and uv; paid extras coming soon</td>
       <td style="text-align: right; vertical-align: middle;">🟢</td>
     </tr>
   </tbody>
