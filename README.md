@@ -4,9 +4,9 @@
   <img width="300" alt="Awesome Free Dev Tools" src="awesome-free-dev-tools.png">
 </div>
 
-[![Total Tools](https://img.shields.io/badge/Total_Tools-55-blue?style=for-the-badge)](https://github.com/pnnnhan99/awesome-free-dev-tools)
+[![Total Tools](https://img.shields.io/badge/Total_Tools-56-blue?style=for-the-badge)](https://github.com/pnnnhan99/awesome-free-dev-tools)
 [![Online](https://img.shields.io/badge/Online-55-brightgreen?style=for-the-badge)](https://github.com/pnnnhan99/awesome-free-dev-tools)
-[![Offline](https://img.shields.io/badge/Offline-0-red?style=for-the-badge)](https://github.com/pnnnhan99/awesome-free-dev-tools)
+[![Offline](https://img.shields.io/badge/Offline-1-red?style=for-the-badge)](https://github.com/pnnnhan99/awesome-free-dev-tools)
 [![Auto Update](https://img.shields.io/badge/Auto_Update-Active-purple?style=for-the-badge&logo=github-actions)](https://github.com/pnnnhan99/awesome-free-dev-tools)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge)](https://opensource.org/licenses/MIT)
 
@@ -18,10 +18,10 @@
 
 | Metric | Value |
 |---|---|
-| Total Tools | 55 |
+| Total Tools | 56 |
 | 🟢 Online | 55 |
-| 🔴 Offline | 0 |
-| Last Updated | 12/16/2026, 12:55:46 AM (GMT+7) |
+| 🔴 Offline | 1 |
+| Last Updated | 12/16/2026, 3:48:05 PM (GMT+7) |
 
 ---
 
@@ -589,7 +589,7 @@
       <td style="vertical-align: middle;"><a href="https://github.com/fbsamples/messenger-platform-samples">messenger-platform-samples</a></td>
       <td style="vertical-align: middle;">Official Facebook Messenger platform samples</td>
       <td style="text-align: center; vertical-align: middle;">Open Source</td>
-      <td style="text-align: right; vertical-align: middle;">🟢</td>
+      <td style="text-align: right; vertical-align: middle;">🔴</td>
     </tr>
   </tbody>
 </table>
@@ -618,6 +618,12 @@
       <td style="vertical-align: middle;"><a href="https://piccollages.com/compress-image">PicCollages</a></td>
       <td style="vertical-align: middle;">Compress multiple JPG, PNG and WebP images in the browser; adjust output quality and download images individually or as a ZIP</td>
       <td style="text-align: center; vertical-align: middle;">Free: No account required</td>
+      <td style="text-align: right; vertical-align: middle;">🟢</td>
+    </tr>
+    <tr>
+      <td style="vertical-align: middle;"><a href="https://audiovisualizeronline.com/">Audio Visualizer Online</a></td>
+      <td style="vertical-align: middle;">Client-side WebCodecs and WebGL2 audio visualizer, ITU-R BS.1770 LUFS loudness meter, spectrogram, and 60fps MP4/WebM/PNG exporter in the browser</td>
+      <td style="text-align: center; vertical-align: middle;">Free: 100% client-side, no account or upload limits</td>
       <td style="text-align: right; vertical-align: middle;">🟢</td>
     </tr>
   </tbody>
@@ -662,5 +668,5 @@
 </p>
 
 <p align="center">
-  🕐 Last updated: 12/16/2026, 12:55:46 AM
+  🕐 Last updated: 12/16/2026, 3:48:05 PM
 </p>
