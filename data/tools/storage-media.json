@@ -12,5 +12,12 @@
         "category": "Storage & Media",
         "purpose": "Compress multiple JPG, PNG and WebP images in the browser; adjust output quality and download images individually or as a ZIP",
         "pricing": "Free: No account required"
+    },
+    {
+        "name": "Audio Visualizer Online",
+        "url": "https://audiovisualizeronline.com/",
+        "category": "Storage & Media",
+        "purpose": "Client-side WebCodecs and WebGL2 audio visualizer, ITU-R BS.1770 LUFS loudness meter, spectrogram, and 60fps MP4/WebM/PNG exporter in the browser",
+        "pricing": "Free: 100% client-side, no account or upload limits"
     }
 ]
