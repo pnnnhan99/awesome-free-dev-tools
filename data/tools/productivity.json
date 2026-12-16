@@ -5,5 +5,12 @@
         "category": "Productivity",
         "purpose": "Documentation, planning and notes",
         "pricing": "Free Tier"
+    },
+    {
+        "name": "Publishr",
+        "url": "https://github.com/CancelYourSaas/publishr-mcp",
+        "category": "Productivity",
+        "purpose": "MCP server that writes, scores and publishes SEO articles to WordPress, Ghost, Notion, Shopify, HubSpot or a webhook from Claude",
+        "pricing": "Free: Open Source (MIT); uses your own publishing accounts; paid extras coming soon"
     }
 ]

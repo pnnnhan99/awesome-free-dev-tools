@@ -12,5 +12,19 @@
         "category": "Storage & Media",
         "purpose": "Compress multiple JPG, PNG and WebP images in the browser; adjust output quality and download images individually or as a ZIP",
         "pricing": "Free: No account required"
+    },
+    {
+        "name": "Hookcut",
+        "url": "https://github.com/CancelYourSaas/hookcut-mcp",
+        "category": "Storage & Media",
+        "purpose": "MCP server that turns long videos into branded, captioned vertical shorts, with your AI picking the moments",
+        "pricing": "Free: Open Source (MIT); runs locally via npx and uv; paid extras coming soon"
+    },
+    {
+        "name": "Slidecut",
+        "url": "https://github.com/CancelYourSaas/slidecut-mcp",
+        "category": "Storage & Media",
+        "purpose": "MCP server that writes and renders TikTok and Instagram photo slideshows locally",
+        "pricing": "Free: Open Source (MIT); runs locally via npx and uv; paid extras coming soon"
     }
 ]
