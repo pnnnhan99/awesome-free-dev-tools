@@ -5,5 +5,12 @@
         "category": "UI & Design",
         "purpose": "Clone/recreate web UI elements",
         "pricing": "Free"
+    },
+    {
+        "name": "WarpImage SVG Warper",
+        "url": "https://warpimage.com/svg-warper",
+        "category": "UI & Design",
+        "purpose": "Client-side SVG & text path warper (arc, arch, wave, flag, freeform mesh) with clean Bézier SVG export, no signup",
+        "pricing": "Free (client-side SVG warping & export; optional paid Pro/packs for high-res 3D effects)"
     }
 ]
