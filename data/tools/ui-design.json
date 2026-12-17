@@ -5,5 +5,12 @@
         "category": "UI & Design",
         "purpose": "Clone/recreate web UI elements",
         "pricing": "Free"
+    },
+    {
+        "name": "Play Size Comparison (Screen & Device Scale)",
+        "url": "https://playsizecomparison.com/screen-size-comparison",
+        "category": "UI & Design",
+        "purpose": "Compare monitor, laptop, tablet, and smartphone physical dimensions and PPI at real 1:1 scale with zero login",
+        "pricing": "100% Free: All 269 real-world scale models, device/laptop screen comparators, and 84 country maps work with zero paywalls or sign-ups"
     }
 ]
