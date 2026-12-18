@@ -12,5 +12,12 @@
         "category": "Storage & Media",
         "purpose": "Compress multiple JPG, PNG and WebP images in the browser; adjust output quality and download images individually or as a ZIP",
         "pricing": "Free: No account required"
+    },
+    {
+        "name": "SnapShrink Tools",
+        "url": "https://snapshrink-tools.pages.dev",
+        "category": "Storage & Media",
+        "purpose": "Browser-only image toolkit: compress to a target KB, convert, resize, crop, make 300/600 DPI passport photos and print sheets, up to 60 files per batch",
+        "pricing": "Free: no account; ad-supported, optional paid packs"
     }
 ]
