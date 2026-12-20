@@ -434,6 +434,12 @@
       <td style="text-align: center; vertical-align: middle;">Free</td>
       <td style="text-align: right; vertical-align: middle;">🟢</td>
     </tr>
+    <tr>
+      <td style="vertical-align: middle;"><a href="https://vutantai95.github.io/paydesk-tools/tools/vietbulk/">VietBulk QR</a></td>
+      <td style="vertical-align: middle;">Offline bulk EMVCo VietQR generator (57 VN banks, CSV batch export &amp; MIT Python SDK)</td>
+      <td style="text-align: center; vertical-align: middle;">Free</td>
+      <td style="text-align: right; vertical-align: middle;">??</td>
+    </tr>
   </tbody>
 </table>
 
