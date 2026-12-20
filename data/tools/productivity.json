@@ -5,5 +5,12 @@
         "category": "Productivity",
         "purpose": "Documentation, planning and notes",
         "pricing": "Free Tier"
+    },
+    {
+        "name": "PdfWord",
+        "url": "https://pdfwordtools.pages.dev",
+        "category": "Productivity",
+        "purpose": "61 free PDF tools that run 100% in your browser, no signup, no watermark",
+        "pricing": "Free"
     }
 ]
