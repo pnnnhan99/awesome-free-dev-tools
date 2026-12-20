@@ -5,5 +5,12 @@
         "category": "AI & ML",
         "purpose": "AI models, datasets, and Spaces hosting",
         "pricing": "Free Tier"
+    },
+    {
+        "name": "TokenMost",
+        "url": "https://tokenmost.com/en.html",
+        "category": "AI & ML",
+        "purpose": "Directory of free AI API quotas, trial credits, and discounts; each entry links to the provider's official page with the date it was checked",
+        "pricing": "Free Tier"
     }
 ]
