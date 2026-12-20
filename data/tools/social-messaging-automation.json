@@ -47,5 +47,12 @@
         "category": "Social & Messaging Automation",
         "purpose": "Official Facebook Messenger platform samples",
         "pricing": "Open Source"
+    },
+    {
+        "name": "Zumpo",
+        "url": "https://zumpo.io/",
+        "category": "Social & Messaging Automation",
+        "purpose": "Schedule social posts via API and receive signed delivery webhooks",
+        "pricing": "Free tier: first 2 connected accounts. Live publishing on X costs extra."
     }
 ]
