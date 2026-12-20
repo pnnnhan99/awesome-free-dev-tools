@@ -26,5 +26,12 @@
         "category": "Developer Tools",
         "purpose": "Create and run mock REST APIs locally to develop and test frontend applications without a live backend",
         "pricing": "Free: Open Source (MIT); paid plans available for team and cloud features"
+    },
+    {
+        "name": "IAP Screenshot Check",
+        "url": "https://iapscreenshot.com/",
+        "category": "Developer Tools",
+        "purpose": "Client-side App Store Connect IAP review screenshot dimension validator with zero upload and no login",
+        "pricing": "Free"
     }
 ]
