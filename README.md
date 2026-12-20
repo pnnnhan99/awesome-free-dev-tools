@@ -434,6 +434,12 @@
       <td style="text-align: center; vertical-align: middle;">Free</td>
       <td style="text-align: right; vertical-align: middle;">🟢</td>
     </tr>
+      <tr>
+      <td style="vertical-align: middle;"><a href="https://github.com/IMBAwallet/agent-mcp">IMBA Wallet Agent MCP</a></td>
+      <td style="vertical-align: middle;">MIT MCP server &amp; Ed25519 API for virtual Visa/Mastercard cards, 150+ country travel eSIMs, and 20,000+ gift cards (keyless docs MCP + crypto spend)</td>
+      <td style="text-align: center; vertical-align: middle;">Free (MIT)</td>
+      <td style="text-align: right; vertical-align: middle;">🟢</td>
+    </tr>
   </tbody>
 </table>
 
