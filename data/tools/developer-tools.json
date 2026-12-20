@@ -26,5 +26,12 @@
         "category": "Developer Tools",
         "purpose": "Create and run mock REST APIs locally to develop and test frontend applications without a live backend",
         "pricing": "Free: Open Source (MIT); paid plans available for team and cloud features"
+    },
+    {
+        "name": "MuseTool",
+        "url": "https://musetool.online",
+        "category": "Developer Tools",
+        "purpose": "1,092 free browser-based tools including developer utilities, SEO tools, calculators, converters, image and text tools, no signup",
+        "pricing": "Free"
     }
 ]
