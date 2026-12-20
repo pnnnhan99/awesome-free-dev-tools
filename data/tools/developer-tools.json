@@ -26,5 +26,12 @@
         "category": "Developer Tools",
         "purpose": "Create and run mock REST APIs locally to develop and test frontend applications without a live backend",
         "pricing": "Free: Open Source (MIT); paid plans available for team and cloud features"
+    },
+    {
+        "name": "Akii: SEO & AI Search Optimizer",
+        "url": "https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer",
+        "category": "Developer Tools",
+        "purpose": "Claude Code plugin for checking pages, finding broken links and adding structured data.",
+        "pricing": "Free and open source (MIT). Requires access to Claude Code."
     }
 ]
