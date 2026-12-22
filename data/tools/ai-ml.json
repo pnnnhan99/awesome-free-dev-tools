@@ -5,5 +5,12 @@
         "category": "AI & ML",
         "purpose": "AI models, datasets, and Spaces hosting",
         "pricing": "Free Tier"
+    },
+    {
+        "name": "60db",
+        "url": "https://60db.ai",
+        "category": "AI & ML",
+        "purpose": "Text-to-speech and speech-to-text API with voice cloning",
+        "pricing": "Free Tier: 3,000 credits/month (1 credit = 1 text-to-speech character), 1 concurrent request, no credit card"
     }
 ]
