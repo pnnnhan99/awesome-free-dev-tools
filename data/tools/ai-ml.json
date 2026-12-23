@@ -5,5 +5,12 @@
         "category": "AI & ML",
         "purpose": "AI models, datasets, and Spaces hosting",
         "pricing": "Free Tier"
+    },
+    {
+        "name": "AITools",
+        "url": "https://allaitools.app/",
+        "category": "AI & ML",
+        "purpose": "Curated directory of 107 reviewed AI tools and open-source models with verified pricing tiers, side-by-side comparisons, browser-local AI Stack folders, and Markdown endpoints",
+        "pricing": "Free"
     }
 ]
