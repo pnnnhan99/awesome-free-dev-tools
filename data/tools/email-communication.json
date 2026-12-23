@@ -5,5 +5,12 @@
         "category": "Email & Communication",
         "purpose": "Transactional email for developers",
         "pricing": "Free Tier"
+    },
+    {
+        "name": "Elma",
+        "url": "https://elma.sh",
+        "category": "Email & Communication",
+        "purpose": "Email API for transactional and marketing email on one contact list",
+        "pricing": "Free Tier: 1,000 emails/month"
     }
 ]
