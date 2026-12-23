@@ -5,5 +5,26 @@
         "category": "Email & Communication",
         "purpose": "Transactional email for developers",
         "pricing": "Free Tier"
+    },
+    {
+        "name": "Mailcheck",
+        "url": "https://mailcheck.moersbergerit.de/en/",
+        "category": "Email & Communication",
+        "purpose": "GDPR-compliant disposable & alias email detection via web UI and JSON REST API without storing queried addresses",
+        "pricing": "Free"
+    },
+    {
+        "name": "SealedInbox",
+        "url": "https://sealedinbox.eu/",
+        "category": "Email & Communication",
+        "purpose": "GDPR-compliant temporary disposable email inboxes for QA and software testing without registration",
+        "pricing": "Free"
+    },
+    {
+        "name": "DMARC-Check",
+        "url": "https://dmarc.moersbergerit.de/",
+        "category": "Email & Communication",
+        "purpose": "Instant browser-based SPF, DKIM and DMARC DNS record analyzer with plain-language policy explanations",
+        "pricing": "Free"
     }
 ]

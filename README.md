@@ -4,8 +4,8 @@
   <img width="300" alt="Awesome Free Dev Tools" src="awesome-free-dev-tools.png">
 </div>
 
-[![Total Tools](https://img.shields.io/badge/Total_Tools-55-blue?style=for-the-badge)](https://github.com/pnnnhan99/awesome-free-dev-tools)
-[![Online](https://img.shields.io/badge/Online-55-brightgreen?style=for-the-badge)](https://github.com/pnnnhan99/awesome-free-dev-tools)
+[![Total Tools](https://img.shields.io/badge/Total_Tools-58-blue?style=for-the-badge)](https://github.com/pnnnhan99/awesome-free-dev-tools)
+[![Online](https://img.shields.io/badge/Online-58-brightgreen?style=for-the-badge)](https://github.com/pnnnhan99/awesome-free-dev-tools)
 [![Offline](https://img.shields.io/badge/Offline-0-red?style=for-the-badge)](https://github.com/pnnnhan99/awesome-free-dev-tools)
 [![Auto Update](https://img.shields.io/badge/Auto_Update-Active-purple?style=for-the-badge&logo=github-actions)](https://github.com/pnnnhan99/awesome-free-dev-tools)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge)](https://opensource.org/licenses/MIT)
@@ -18,10 +18,10 @@
 
 | Metric | Value |
 |---|---|
-| Total Tools | 55 |
-| 🟢 Online | 55 |
+| Total Tools | 58 |
+| 🟢 Online | 58 |
 | 🔴 Offline | 0 |
-| Last Updated | 12/23/2026, 11:25:28 AM (GMT+7) |
+| Last Updated | 12/23/2026, 5:11:35 PM (GMT+7) |
 
 ---
 
@@ -388,6 +388,24 @@
       <td style="text-align: center; vertical-align: middle;">Free Tier</td>
       <td style="text-align: right; vertical-align: middle;">🟢</td>
     </tr>
+    <tr>
+      <td style="vertical-align: middle;"><a href="https://mailcheck.moersbergerit.de/en/">Mailcheck</a></td>
+      <td style="vertical-align: middle;">GDPR-compliant disposable & alias email detection via web UI and JSON REST API without storing queried addresses</td>
+      <td style="text-align: center; vertical-align: middle;">Free</td>
+      <td style="text-align: right; vertical-align: middle;">🟢</td>
+    </tr>
+    <tr>
+      <td style="vertical-align: middle;"><a href="https://sealedinbox.eu/">SealedInbox</a></td>
+      <td style="vertical-align: middle;">GDPR-compliant temporary disposable email inboxes for QA and software testing without registration</td>
+      <td style="text-align: center; vertical-align: middle;">Free</td>
+      <td style="text-align: right; vertical-align: middle;">🟢</td>
+    </tr>
+    <tr>
+      <td style="vertical-align: middle;"><a href="https://dmarc.moersbergerit.de/">DMARC-Check</a></td>
+      <td style="vertical-align: middle;">Instant browser-based SPF, DKIM and DMARC DNS record analyzer with plain-language policy explanations</td>
+      <td style="text-align: center; vertical-align: middle;">Free</td>
+      <td style="text-align: right; vertical-align: middle;">🟢</td>
+    </tr>
   </tbody>
 </table>
 
@@ -662,5 +680,5 @@
 </p>
 
 <p align="center">
-  🕐 Last updated: 12/23/2026, 11:25:28 AM
+  🕐 Last updated: 12/23/2026, 5:11:35 PM
 </p>
