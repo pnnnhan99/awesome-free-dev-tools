@@ -26,5 +26,12 @@
         "category": "Developer Tools",
         "purpose": "Create and run mock REST APIs locally to develop and test frontend applications without a live backend",
         "pricing": "Free: Open Source (MIT); paid plans available for team and cloud features"
+    },
+    {
+        "name": "Claude Limit Saver",
+        "url": "https://github.com/aaqilmohamedkt/claude-limit-saver",
+        "category": "Developer Tools",
+        "purpose": "Local zero-dependency Rust CLI that compresses prompts and context, estimates tokens, dedupes logs, compacts JSON, summarizes chats, and tracks usage budgets so Claude limits last longer; no network or API key",
+        "pricing": "Free: Open Source (MIT)"
     }
 ]
