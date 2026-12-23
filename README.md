@@ -556,6 +556,12 @@
       <td style="text-align: right; vertical-align: middle;">🟢</td>
     </tr>
     <tr>
+      <td style="vertical-align: middle;"><a href="https://posteverywhere.ai/">PostEverywhere</a></td>
+      <td style="vertical-align: middle;">Cross-platform social media scheduling and publishing</td>
+      <td style="vertical-align: middle;">Freemium</td>
+      <td style="vertical-align: middle;">Active</td>
+    </tr>
+    <tr>
       <td style="vertical-align: middle;"><a href="https://github.com/hartleybrody/fb-messenger-bot">fb-messenger-bot</a></td>
       <td style="vertical-align: middle;">Facebook Messenger bot template</td>
       <td style="text-align: center; vertical-align: middle;">Open Source</td>
