@@ -5,5 +5,12 @@
         "category": "Productivity",
         "purpose": "Documentation, planning and notes",
         "pricing": "Free Tier"
+    },
+    {
+        "name": "Cue by Sophon",
+        "url": "https://heycue.io/",
+        "category": "Productivity",
+        "purpose": "Cross-platform desktop AI voice assistant and local speech workspace for macOS and Windows (featured in Google DeepMind Gemmaverse)",
+        "pricing": "Permanent Free tier ($0, 200 AI credits/day, no credit card required); paid plans for higher usage"
     }
 ]
