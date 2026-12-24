@@ -12,5 +12,12 @@
         "category": "Security",
         "purpose": "Connect personal devices, development machines, and self-hosted services through a secure private network without complex VPN configuration",
         "pricing": "Free Personal plan available; usage and user limits apply"
+    },
+    {
+        "name": "Sophon MCP & PDF Redaction Audit",
+        "url": "https://github.com/Sophon-LLC/sophon-mcp",
+        "category": "Security",
+        "purpose": "Zero-dependency offline CLI (sophon-pdf-audit), stdio MCP server, GitHub Action (with OASIS SARIF 2.1.0 Code Scanning output), and pre-commit hook that detects failed PDF black-box redactions, residual DocInfo/XMP metadata, and incremental-save history locally",
+        "pricing": "Free (MIT Open Source, zero API keys or file uploads)"
     }
 ]
