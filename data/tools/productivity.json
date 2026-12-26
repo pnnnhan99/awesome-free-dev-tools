@@ -5,5 +5,12 @@
         "category": "Productivity",
         "purpose": "Documentation, planning and notes",
         "pricing": "Free Tier"
+    },
+    {
+        "name": "True Cost Calculator (Is It Worth Buying)",
+        "url": "https://isitworthbuying.org/tools/true-cost-calculator/",
+        "category": "Productivity",
+        "purpose": "Browser-local 1-year and 3-year ownership cost-per-use calculator for evaluating D2C purchases, shipping, subscriptions, and hidden checkout upsells",
+        "pricing": "Free"
     }
 ]
