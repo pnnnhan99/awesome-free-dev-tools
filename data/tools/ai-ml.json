@@ -5,5 +5,12 @@
         "category": "AI & ML",
         "purpose": "AI models, datasets, and Spaces hosting",
         "pricing": "Free Tier"
+    },
+    {
+        "name": "Free LLM API Hub",
+        "url": "https://github.com/pacocartones/free-llm-api-hub",
+        "category": "AI & ML",
+        "purpose": "Dataset and static JSON API of free tiers and trial credits for LLM, speech, embedding, rerank and OCR APIs, each entry dated and linked to the provider's docs; includes an MCP server",
+        "pricing": "Free: Open Source (MIT)"
     }
 ]
