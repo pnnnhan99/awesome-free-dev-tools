@@ -1,16 +1,23 @@
 [
-    {
-        "name": "Dockhand",
-        "url": "https://dockhand.pro",
-        "category": "DevOps",
-        "purpose": "Docker management",
-        "pricing": "Free Tier"
-    },
-    {
-        "name": "Uptime Kuma",
-        "url": "https://uptime.kuma.pet/",
-        "category": "DevOps",
-        "purpose": "Self-hosted monitoring dashboard for websites, APIs, servers, and network services with notifications when services become unavailable",
-        "pricing": "Free: Open Source (MIT); self-hosted"
-    }
+  {
+    "name": "Dockhand",
+    "url": "https://dockhand.pro",
+    "category": "DevOps",
+    "purpose": "Docker management",
+    "pricing": "Free Tier"
+  },
+  {
+    "name": "Uptime Kuma",
+    "url": "https://uptime.kuma.pet/",
+    "category": "DevOps",
+    "purpose": "Self-hosted monitoring dashboard for websites, APIs, servers, and network services with notifications when services become unavailable",
+    "pricing": "Free: Open Source (MIT); self-hosted"
+  },
+  {
+    "name": "ZeroLog Pipeline Converter",
+    "url": "https://pipeline-converter.zerolog.ch/",
+    "category": "DevOps",
+    "purpose": "Local-first Rust/WebAssembly CI/CD pipeline converter supporting GitHub Actions, GitLab CI/CD, Forgejo Actions, Gitea Actions, Woodpecker CI, Drone CI, and Jenkins Declarative with secret-literal redaction and permission diagnostics",
+    "pricing": "Free: Open Source (MIT); browser WASM + CLI"
+  }
 ]
