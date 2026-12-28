@@ -26,5 +26,12 @@
         "category": "Developer Tools",
         "purpose": "Create and run mock REST APIs locally to develop and test frontend applications without a live backend",
         "pricing": "Free: Open Source (MIT); paid plans available for team and cloud features"
+    },
+    {
+        "name": "Infinio Tools",
+        "url": "https://infiniotools.com/dev",
+        "category": "Developer Tools",
+        "purpose": "Browser-based developer utilities: JSON formatter and schema validator, JWT decoder, regex tester, cron parser, SQL formatter and hash generator",
+        "pricing": "Free, no signup; ad-supported"
     }
 ]
