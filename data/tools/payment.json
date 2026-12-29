@@ -5,5 +5,12 @@
         "category": "Payment",
         "purpose": "Payment integration (VietQR & Banking)",
         "pricing": "Free"
+    },
+    {
+        "name": "Zestify Fee Calculator",
+        "url": "https://zestify7.online/stripe-fee-calculator/",
+        "category": "Payment",
+        "purpose": "Free browser calculators and open-source CLI/MCP server for Stripe, PayPal, Square, Shopify, Etsy, and Upwork fee and gross-up math",
+        "pricing": "100% Free (no signup; MIT-licensed CLI/MCP)"
     }
 ]
