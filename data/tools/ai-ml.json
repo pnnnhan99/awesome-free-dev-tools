@@ -5,5 +5,12 @@
         "category": "AI & ML",
         "purpose": "AI models, datasets, and Spaces hosting",
         "pricing": "Free Tier"
+    },
+    {
+        "name": "SAM 3D",
+        "url": "https://sam-3d.com",
+        "category": "AI & ML",
+        "purpose": "Turns a single photo into segmented 3D objects, people, and scenes with GLB, OBJ, or PLY export for game, AR, and product workflows",
+        "pricing": "Free Tier: $0 plan includes 10 credits monthly plus a 5-credit welcome gift, Standard mode only, up to 60k polygons, up to 2 downloads/day, limited queue, CC BY 4.0 assets; no PBR textures or Pro/Ultra modes."
     }
 ]
