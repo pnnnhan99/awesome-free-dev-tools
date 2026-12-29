@@ -12,5 +12,12 @@
         "category": "DevOps",
         "purpose": "Self-hosted monitoring dashboard for websites, APIs, servers, and network services with notifications when services become unavailable",
         "pricing": "Free: Open Source (MIT); self-hosted"
+    },
+    {
+        "name": "MOTSELL Compose Check",
+        "url": "https://github.com/motsell/compose-check",
+        "category": "DevOps",
+        "purpose": "Offline zero-dependency Node.js CLI for Docker Compose migration readiness checklists and snapshot comparison",
+        "pricing": "Free: Open Source (MIT)"
     }
 ]
