@@ -4,9 +4,9 @@
   <img width="300" alt="Awesome Free Dev Tools" src="awesome-free-dev-tools.png">
 </div>
 
-[![Total Tools](https://img.shields.io/badge/Total_Tools-55-blue?style=for-the-badge)](https://github.com/pnnnhan99/awesome-free-dev-tools)
+[![Total Tools](https://img.shields.io/badge/Total_Tools-56-blue?style=for-the-badge)](https://github.com/pnnnhan99/awesome-free-dev-tools)
 [![Online](https://img.shields.io/badge/Online-55-brightgreen?style=for-the-badge)](https://github.com/pnnnhan99/awesome-free-dev-tools)
-[![Offline](https://img.shields.io/badge/Offline-0-red?style=for-the-badge)](https://github.com/pnnnhan99/awesome-free-dev-tools)
+[![Offline](https://img.shields.io/badge/Offline-1-red?style=for-the-badge)](https://github.com/pnnnhan99/awesome-free-dev-tools)
 [![Auto Update](https://img.shields.io/badge/Auto_Update-Active-purple?style=for-the-badge&logo=github-actions)](https://github.com/pnnnhan99/awesome-free-dev-tools)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge)](https://opensource.org/licenses/MIT)
 
@@ -18,10 +18,10 @@
 
 | Metric | Value |
 |---|---|
-| Total Tools | 55 |
+| Total Tools | 56 |
 | 🟢 Online | 55 |
-| 🔴 Offline | 0 |
-| Last Updated | 12/28/2026, 11:16:47 AM (GMT+7) |
+| 🔴 Offline | 1 |
+| Last Updated | 12/29/2026, 12:28:52 PM (GMT+7) |
 
 ---
 
@@ -199,6 +199,12 @@
       <td style="vertical-align: middle;"><a href="https://huggingface.co">Hugging Face</a></td>
       <td style="vertical-align: middle;">AI models, datasets, and Spaces hosting</td>
       <td style="text-align: center; vertical-align: middle;">Free Tier</td>
+      <td style="text-align: right; vertical-align: middle;">🟢</td>
+    </tr>
+    <tr>
+      <td style="vertical-align: middle;"><a href="https://finevoice.org">Fine Voice</a></td>
+      <td style="vertical-align: middle;">Browser AI voice studio for text-to-speech, voice cloning and voice design, plus a developer TTS API; free demo up to 120 characters per conversion</td>
+      <td style="text-align: center; vertical-align: middle;">Free Tier: 120 characters per conversion in the in-browser demo; free accounts get 15 welcome credits. Paid plans from $9.90/month lift the limit to 1,000 characters.</td>
       <td style="text-align: right; vertical-align: middle;">🟢</td>
     </tr>
   </tbody>
@@ -507,7 +513,7 @@
       <td style="vertical-align: middle;"><a href="https://tailscale.com/">Tailscale</a></td>
       <td style="vertical-align: middle;">Connect personal devices, development machines, and self-hosted services through a secure private network without complex VPN configuration</td>
       <td style="text-align: center; vertical-align: middle;">Free Personal plan available; usage and user limits apply</td>
-      <td style="text-align: right; vertical-align: middle;">🟢</td>
+      <td style="text-align: right; vertical-align: middle;">🔴</td>
     </tr>
   </tbody>
 </table>
@@ -662,5 +668,5 @@
 </p>
 
 <p align="center">
-  🕐 Last updated: 12/28/2026, 11:16:47 AM
+  🕐 Last updated: 12/29/2026, 12:28:52 PM
 </p>

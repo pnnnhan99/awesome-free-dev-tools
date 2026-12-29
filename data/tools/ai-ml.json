@@ -5,5 +5,12 @@
         "category": "AI & ML",
         "purpose": "AI models, datasets, and Spaces hosting",
         "pricing": "Free Tier"
+    },
+    {
+        "name": "Fine Voice",
+        "url": "https://finevoice.org",
+        "category": "AI & ML",
+        "purpose": "Browser AI voice studio for text-to-speech, voice cloning and voice design, plus a developer TTS API; free demo up to 120 characters per conversion",
+        "pricing": "Free Tier: 120 characters per conversion in the in-browser demo; free accounts get 15 welcome credits. Paid plans from $9.90/month lift the limit to 1,000 characters."
     }
 ]
