@@ -26,5 +26,12 @@
         "category": "Developer Tools",
         "purpose": "Create and run mock REST APIs locally to develop and test frontend applications without a live backend",
         "pricing": "Free: Open Source (MIT); paid plans available for team and cloud features"
+    },
+    {
+        "name": "Wix Blog Export Converter",
+        "url": "https://prometheus-maker.github.io/wix-blog-export/",
+        "category": "Developer Tools",
+        "purpose": "Convert a Wix blog RSS feed into a WordPress WXR file, Markdown ZIP or CSV in the browser and show the 20-post feed limits",
+        "pricing": "Free: no account, no upload; Wix's RSS feed carries only the 20 newest posts, and excerpts are about 500 characters unless full text is in the feed"
     }
 ]
