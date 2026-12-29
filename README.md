@@ -4,8 +4,8 @@
   <img width="300" alt="Awesome Free Dev Tools" src="awesome-free-dev-tools.png">
 </div>
 
-[![Total Tools](https://img.shields.io/badge/Total_Tools-55-blue?style=for-the-badge)](https://github.com/pnnnhan99/awesome-free-dev-tools)
-[![Online](https://img.shields.io/badge/Online-55-brightgreen?style=for-the-badge)](https://github.com/pnnnhan99/awesome-free-dev-tools)
+[![Total Tools](https://img.shields.io/badge/Total_Tools-57-blue?style=for-the-badge)](https://github.com/pnnnhan99/awesome-free-dev-tools)
+[![Online](https://img.shields.io/badge/Online-57-brightgreen?style=for-the-badge)](https://github.com/pnnnhan99/awesome-free-dev-tools)
 [![Offline](https://img.shields.io/badge/Offline-0-red?style=for-the-badge)](https://github.com/pnnnhan99/awesome-free-dev-tools)
 [![Auto Update](https://img.shields.io/badge/Auto_Update-Active-purple?style=for-the-badge&logo=github-actions)](https://github.com/pnnnhan99/awesome-free-dev-tools)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge)](https://opensource.org/licenses/MIT)
@@ -18,10 +18,10 @@
 
 | Metric | Value |
 |---|---|
-| Total Tools | 55 |
-| 🟢 Online | 55 |
+| Total Tools | 57 |
+| 🟢 Online | 57 |
 | 🔴 Offline | 0 |
-| Last Updated | 12/29/2026, 12:35:43 PM (GMT+7) |
+| Last Updated | 12/29/2026, 3:55:53 PM (GMT+7) |
 
 ---
 
@@ -383,6 +383,12 @@
   </thead>
   <tbody>
     <tr>
+      <td style="vertical-align: middle;"><a href="https://easyleadcloud.com/tools/mx-email-checker">EasyLeadCloud MX Email Checker</a></td>
+      <td style="vertical-align: middle;">Free browser utility and open-source Node.js CLI/MCP server to verify DNS MX, SPF, and DMARC records via DNS-over-HTTPS</td>
+      <td style="text-align: center; vertical-align: middle;">100% Free (no account required; MIT-licensed CLI/MCP)</td>
+      <td style="text-align: right; vertical-align: middle;">🟢</td>
+    </tr>
+    <tr>
       <td style="vertical-align: middle;"><a href="https://resend.com">Resend</a></td>
       <td style="vertical-align: middle;">Transactional email for developers</td>
       <td style="text-align: center; vertical-align: middle;">Free Tier</td>
@@ -432,6 +438,12 @@
       <td style="vertical-align: middle;"><a href="https://sepay.vn">SePay</a></td>
       <td style="vertical-align: middle;">Payment integration (VietQR & Banking)</td>
       <td style="text-align: center; vertical-align: middle;">Free</td>
+      <td style="text-align: right; vertical-align: middle;">🟢</td>
+    </tr>
+    <tr>
+      <td style="vertical-align: middle;"><a href="https://zestify7.online/stripe-fee-calculator/">Zestify Fee Calculator</a></td>
+      <td style="vertical-align: middle;">Free browser calculators and open-source CLI/MCP server for Stripe, PayPal, Square, Shopify, Etsy, and Upwork fee and gross-up math</td>
+      <td style="text-align: center; vertical-align: middle;">100% Free (no signup; MIT-licensed CLI/MCP)</td>
       <td style="text-align: right; vertical-align: middle;">🟢</td>
     </tr>
   </tbody>
@@ -662,5 +674,5 @@
 </p>
 
 <p align="center">
-  🕐 Last updated: 12/29/2026, 12:35:43 PM
+  🕐 Last updated: 12/29/2026, 3:55:53 PM
 </p>

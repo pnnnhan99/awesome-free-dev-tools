@@ -1,5 +1,12 @@
 [
     {
+        "name": "EasyLeadCloud MX Email Checker",
+        "url": "https://easyleadcloud.com/tools/mx-email-checker",
+        "category": "Email & Communication",
+        "purpose": "Free browser utility and open-source Node.js CLI/MCP server to verify DNS MX, SPF, and DMARC records via DNS-over-HTTPS",
+        "pricing": "100% Free (no account required; MIT-licensed CLI/MCP)"
+    },
+    {
         "name": "Resend",
         "url": "https://resend.com",
         "category": "Email & Communication",
