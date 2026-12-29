@@ -26,5 +26,12 @@
         "category": "Developer Tools",
         "purpose": "Create and run mock REST APIs locally to develop and test frontend applications without a live backend",
         "pricing": "Free: Open Source (MIT); paid plans available for team and cloud features"
+    },
+    {
+        "name": "PageFacet Free Web Tools",
+        "url": "https://pagefacet.dev/tools",
+        "category": "Developer Tools",
+        "purpose": "Five free no-login web tools for screenshots, URL-to-Markdown, fonts, color palettes, and DNS/TLS site checks",
+        "pricing": "Free"
     }
 ]
