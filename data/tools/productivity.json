@@ -5,5 +5,26 @@
         "category": "Productivity",
         "purpose": "Documentation, planning and notes",
         "pricing": "Free Tier"
+    },
+    {
+        "name": "GradeCalculator.top",
+        "url": "https://gradecalculator.top/",
+        "category": "Productivity",
+        "purpose": "Zero-cookie suite of 26 client-side grade and GPA calculators including weighted final exam target, EZ Grader, curve histograms, and .edu-verified university GPA scales",
+        "pricing": "Free"
+    },
+    {
+        "name": "SpinWheelSocial",
+        "url": "https://spinwheelsocial.com/",
+        "category": "Productivity",
+        "purpose": "Free 3D random picker wheel powered by Web Crypto CSPRNG with shareable wheel presets, classroom picker mode, and transparent OBS browser source overlay",
+        "pricing": "Free"
+    },
+    {
+        "name": "SoundboardTap",
+        "url": "https://soundboardtap.com/",
+        "category": "Productivity",
+        "purpose": "Zero-latency browser soundboard with 376+ Web Audio synthesized presets, custom sound pad mixer, and client-side 16-bit WAV export with no login required",
+        "pricing": "Free"
     }
 ]
