@@ -4,9 +4,9 @@
   <img width="300" alt="Awesome Free Dev Tools" src="awesome-free-dev-tools.png">
 </div>
 
-[![Total Tools](https://img.shields.io/badge/Total_Tools-55-blue?style=for-the-badge)](https://github.com/pnnnhan99/awesome-free-dev-tools)
-[![Online](https://img.shields.io/badge/Online-55-brightgreen?style=for-the-badge)](https://github.com/pnnnhan99/awesome-free-dev-tools)
-[![Offline](https://img.shields.io/badge/Offline-0-red?style=for-the-badge)](https://github.com/pnnnhan99/awesome-free-dev-tools)
+[![Total Tools](https://img.shields.io/badge/Total_Tools-56-blue?style=for-the-badge)](https://github.com/pnnnhan99/awesome-free-dev-tools)
+[![Online](https://img.shields.io/badge/Online-54-brightgreen?style=for-the-badge)](https://github.com/pnnnhan99/awesome-free-dev-tools)
+[![Offline](https://img.shields.io/badge/Offline-2-red?style=for-the-badge)](https://github.com/pnnnhan99/awesome-free-dev-tools)
 [![Auto Update](https://img.shields.io/badge/Auto_Update-Active-purple?style=for-the-badge&logo=github-actions)](https://github.com/pnnnhan99/awesome-free-dev-tools)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge)](https://opensource.org/licenses/MIT)
 
@@ -18,10 +18,10 @@
 
 | Metric | Value |
 |---|---|
-| Total Tools | 55 |
-| 🟢 Online | 55 |
-| 🔴 Offline | 0 |
-| Last Updated | 12/29/2026, 12:35:43 PM (GMT+7) |
+| Total Tools | 56 |
+| 🟢 Online | 54 |
+| 🔴 Offline | 2 |
+| Last Updated | 12/29/2026, 5:12:27 PM (GMT+7) |
 
 ---
 
@@ -293,7 +293,7 @@
       <td style="vertical-align: middle;"><a href="https://dbeaver.io/">DBeaver Community</a></td>
       <td style="vertical-align: middle;">Connect to and manage multiple SQL and NoSQL databases with a graphical interface, SQL editor, and data browser</td>
       <td style="text-align: center; vertical-align: middle;">Free: Open Source (Apache-2.0); commercial editions available</td>
-      <td style="text-align: right; vertical-align: middle;">🟢</td>
+      <td style="text-align: right; vertical-align: middle;">🔴</td>
     </tr>
   </tbody>
 </table>
@@ -316,7 +316,7 @@
       <td style="vertical-align: middle;"><a href="https://webhook.site">Webhook.site</a></td>
       <td style="vertical-align: middle;">Instant webhook testing and debugging</td>
       <td style="text-align: center; vertical-align: middle;">Free</td>
-      <td style="text-align: right; vertical-align: middle;">🟢</td>
+      <td style="text-align: right; vertical-align: middle;">🔴</td>
     </tr>
     <tr>
       <td style="vertical-align: middle;"><a href="https://github.com/vostride/agent-qa">Agent QA</a></td>
@@ -334,6 +334,12 @@
       <td style="vertical-align: middle;"><a href="https://mockoon.com/">Mockoon</a></td>
       <td style="vertical-align: middle;">Create and run mock REST APIs locally to develop and test frontend applications without a live backend</td>
       <td style="text-align: center; vertical-align: middle;">Free: Open Source (MIT); paid plans available for team and cloud features</td>
+      <td style="text-align: right; vertical-align: middle;">🟢</td>
+    </tr>
+    <tr>
+      <td style="vertical-align: middle;"><a href="https://pagefacet.dev/tools">PageFacet Free Web Tools</a></td>
+      <td style="vertical-align: middle;">Five free no-login web tools for screenshots, URL-to-Markdown, fonts, color palettes, and DNS/TLS site checks</td>
+      <td style="text-align: center; vertical-align: middle;">Free</td>
       <td style="text-align: right; vertical-align: middle;">🟢</td>
     </tr>
   </tbody>
@@ -662,5 +668,5 @@
 </p>
 
 <p align="center">
-  🕐 Last updated: 12/29/2026, 12:35:43 PM
+  🕐 Last updated: 12/29/2026, 5:12:27 PM
 </p>
