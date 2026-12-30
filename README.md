@@ -434,6 +434,12 @@
       <td style="text-align: center; vertical-align: middle;">Free</td>
       <td style="text-align: right; vertical-align: middle;">🟢</td>
     </tr>
+    <tr>
+      <td style="vertical-align: middle;"><a href="https://thechargebackdesk.com/builder">ChargebackDesk</a></td>
+      <td style="vertical-align: middle;">Free Stripe dispute evidence builder and Visa/Mastercard/Amex/Stripe chargeback reason-code library</td>
+      <td style="text-align: center; vertical-align: middle;">Free (free dispute builder and reason-code library; for disputes filed, 15% of what you recover only if you win and never more than $250 per dispute, $0 if you lose)</td>
+      <td style="text-align: right; vertical-align: middle;">🟢</td>
+    </tr>
   </tbody>
 </table>
 
