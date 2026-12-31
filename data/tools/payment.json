@@ -5,5 +5,12 @@
         "category": "Payment",
         "purpose": "Payment integration (VietQR & Banking)",
         "pricing": "Free"
+    },
+    {
+        "name": "ChargebackDesk",
+        "url": "https://thechargebackdesk.com/builder",
+        "category": "Payment",
+        "purpose": "Free Stripe dispute evidence builder and Visa/Mastercard/Amex/Stripe chargeback reason-code library",
+        "pricing": "Free (free dispute builder and reason-code library; for disputes filed, 15% of what you recover only if you win and never more than $250 per dispute, $0 if you lose)"
     }
 ]
