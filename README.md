@@ -201,6 +201,12 @@
       <td style="text-align: center; vertical-align: middle;">Free Tier</td>
       <td style="text-align: right; vertical-align: middle;">🟢</td>
     </tr>
+    <tr>
+      <td><a href="https://ai.botstest.com/">BotsTest AI Lab</a></td>
+      <td>Browser 3D robotics &amp; embodied-AI simulation lab (74 MuJoCo robots, 41 tasks)</td>
+      <td>Free</td>
+      <td>Active</td>
+    </tr>
   </tbody>
 </table>
 
