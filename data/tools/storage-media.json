@@ -7,6 +7,13 @@
         "pricing": "Free Tier"
     },
     {
+        "name": "FileFeed",
+        "url": "https://www.filefeed.io",
+        "category": "Storage & Media",
+        "purpose": "Hosted SFTP login with a private folder, a web file manager, share links and a REST API",
+        "pricing": "Free Tier: 1 SFTP login, 1 GB storage, 5 GB transfer a month"
+    },
+    {
         "name": "PicCollages",
         "url": "https://piccollages.com/compress-image",
         "category": "Storage & Media",
