@@ -5,5 +5,12 @@
         "category": "Productivity",
         "purpose": "Documentation, planning and notes",
         "pricing": "Free Tier"
+    },
+    {
+        "name": "FreeWebApp",
+        "url": "https://freewebapp.pages.dev/",
+        "category": "Productivity",
+        "purpose": "Free browser-based tool collection — PDF, image, text and developer utilities, no sign-up",
+        "pricing": "Free"
     }
 ]
